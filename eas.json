@@ -6,13 +6,25 @@
   "build": {
     "development": {
       "developmentClient": true,
-      "distribution": "internal"
+      "distribution": "internal",
+      "env": {
+        "EXPO_PUBLIC_CLERK_PUBLISHABLE_KEY": "pk_test_bW9yZS1yYWNjb29uLTk1LmNsZXJrLmFjY291bnRzLmRldiQ",
+        "EXPO_PUBLIC_PLACES_API_KEY": "AIzaSyD0AxL6f9-Dcyz5Ktx2TZXSfNtwN1MjvSA"
+      }
     },
     "preview": {
-      "distribution": "internal"
+      "distribution": "internal",
+      "env": {
+        "EXPO_PUBLIC_CLERK_PUBLISHABLE_KEY": "pk_test_bW9yZS1yYWNjb29uLTk1LmNsZXJrLmFjY291bnRzLmRldiQ",
+        "EXPO_PUBLIC_PLACES_API_KEY": "AIzaSyD0AxL6f9-Dcyz5Ktx2TZXSfNtwN1MjvSA"
+      }
     },
     "production": {
-      "autoIncrement": true
+      "autoIncrement": true,
+      "env": {
+        "EXPO_PUBLIC_CLERK_PUBLISHABLE_KEY": "pk_live_bW9yZS1yYWNjb29uLTk1LmNsZXJrLmFjY291bnRzLmRldiQ",
+        "EXPO_PUBLIC_PLACES_API_KEY": "AIzaSyD0AxL6f9-Dcyz5Ktx2TZXSfNtwN1MjvSA"
+      }
     }
   },
   "submit": {
