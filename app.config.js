@@ -53,10 +53,10 @@ export default {
         origin: "https://uber.dev/",
       },
       eas: {
-        projectId: "674c9e17-a818-432a-9546-d0ed997fd388",
+        projectId: "f3107c7e-99d9-41b2-9593-6fdb87eab03e",
       },
       clerkPublishableKey: process.env.EXPO_PUBLIC_CLERK_PUBLISHABLE_KEY,
     },
-    owner: "mshuheb21",
+    owner: "mshuheb22",
   },
 };
